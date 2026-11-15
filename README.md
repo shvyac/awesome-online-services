@@ -35,6 +35,12 @@ Collaborative JavaScript debugging with live HTML/CSS/JS output. Open source but
 - https://jsbin.com/?html,output
 - https://github.com/jsbin/jsbin ![GitHub stars](https://img.shields.io/github/stars/jsbin/jsbin?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/jsbin/jsbin?style=flat)
 
+### LiveCodes
+Open-source, client-side code playground supporting 90+ languages and frameworks (React, Vue, Svelte, Python via Pyodide, Go, Ruby, and more) — no server or sign-up needed; embeddable via an SDK and self-hostable as static files.
+
+- https://livecodes.io/
+- https://github.com/live-codes/livecodes ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/live-codes/livecodes?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F05%2F08-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/live-codes/livecodes?style=flat)
+
 ## Language playgrounds
 
 ### SharpLab
@@ -84,7 +90,7 @@ Colaboratory — Python notebooks in the browser (great for ML / data work).
 WebAssembly-powered Jupyter that runs entirely in the browser — no server or sign-in needed (Project Jupyter).
 
 - https://jupyter.org/try-jupyter/lab/
-- https://github.com/jupyterlite/jupyterlite ![GitHub stars](https://img.shields.io/github/stars/jupyterlite/jupyterlite?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F07-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jupyterlite/jupyterlite?style=flat)
+- https://github.com/jupyterlite/jupyterlite ![GitHub stars](https://img.shields.io/github/stars/jupyterlite/jupyterlite?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jupyterlite/jupyterlite?style=flat)
 
 ### marimo
 Reactive Python notebooks stored as plain .py files. marimo.app runs notebooks entirely in the browser via WebAssembly (Pyodide), and molab is the free cloud notebook service. marimo was acquired by CoreWeave in October 2025.
@@ -124,6 +130,12 @@ Open-source collection of handy developer utilities (UUID/hash generators, conve
 - https://it-tools.tech/
 - https://github.com/CorentinTh/it-tools ![GitHub stars](https://img.shields.io/github/stars/CorentinTh/it-tools?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2024%2F10%2F22-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/CorentinTh/it-tools?style=flat)
 
+### OmniTools
+Open-source, self-hostable toolbox of 100+ browser-based utilities for images, video, PDF, JSON, CSV, text, and time — files are processed client-side, with no ads or tracking.
+
+- https://omnitools.app/
+- https://github.com/iib0011/omni-tools ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/iib0011/omni-tools?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/iib0011/omni-tools?style=flat)
+
 ### jwt.io
 Decode and inspect JSON Web Tokens (header / payload / signature). Run by Auth0 (Okta).
 
@@ -133,19 +145,25 @@ Decode and inspect JSON Web Tokens (header / payload / signature). Run by Auth0 
 Open-source API client in the browser — REST, GraphQL, WebSocket, and more (Postman alternative).
 
 - https://hoppscotch.io/
-- https://github.com/hoppscotch/hoppscotch ![GitHub stars](https://img.shields.io/github/stars/hoppscotch/hoppscotch?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/hoppscotch/hoppscotch?style=flat)
+- https://github.com/hoppscotch/hoppscotch ![GitHub stars](https://img.shields.io/github/stars/hoppscotch/hoppscotch?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F05-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/hoppscotch/hoppscotch?style=flat)
 
 ### Swagger Editor
 Official open-source browser editor for OpenAPI definitions with a live Swagger UI preview; Swagger Editor 5 also supports OpenAPI 3.1 and AsyncAPI.
 
 - https://editor.swagger.io/
-- https://github.com/swagger-api/swagger-editor ![GitHub stars](https://img.shields.io/github/stars/swagger-api/swagger-editor?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F21-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/swagger-api/swagger-editor?style=flat)
+- https://github.com/swagger-api/swagger-editor ![GitHub stars](https://img.shields.io/github/stars/swagger-api/swagger-editor?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F13-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/swagger-api/swagger-editor?style=flat)
 
 ### JSON Crack
 Visualize JSON, YAML, XML, and CSV as interactive graphs in the browser (open source; premium features moved to ToDiagram).
 
 - https://jsoncrack.com/
 - https://github.com/AykutSarac/jsoncrack.com ![GitHub stars](https://img.shields.io/github/stars/AykutSarac/jsoncrack.com?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F03%2F11-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/AykutSarac/jsoncrack.com?style=flat)
+
+### DuckDB Shell
+DuckDB compiled to WebAssembly — run analytical SQL on local CSV, Parquet, and JSON files (or remote URLs) entirely in the browser.
+
+- https://shell.duckdb.org/
+- https://github.com/duckdb/duckdb-wasm ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb-wasm?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F12%2F16-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/duckdb/duckdb-wasm?style=flat)
 
 ### crontab.guru
 Quick and simple editor for cron schedule expressions, with a plain-English explanation (by Cronitor).
@@ -189,13 +207,13 @@ Hand-drawn style whiteboard for diagrams and sketches — shareable links.
 Free diagram editor — flowcharts, UML, ER, network, and BPMN; imports Visio (.vsdx), Gliffy, and Lucidchart files.
 
 - https://app.diagrams.net/
-- https://github.com/jgraph/drawio ![GitHub stars](https://img.shields.io/github/stars/jgraph/drawio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F23-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jgraph/drawio?style=flat)
+- https://github.com/jgraph/drawio ![GitHub stars](https://img.shields.io/github/stars/jgraph/drawio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F04-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jgraph/drawio?style=flat)
 
 ### drawDB
-Free, open-source database diagram (ER) editor that runs in the browser — design schemas visually and export SQL for MySQL, PostgreSQL, SQLite, SQL Server, and more; no sign-up needed.
+Free, open-source database diagram (ER) editor that runs in the browser — design schemas visually and export SQL for MySQL, PostgreSQL, SQLite, SQL Server, and more; v1.9 can also import an existing database schema via a read-only query (no connection string needed). No sign-up needed.
 
 - https://www.drawdb.app/
-- https://github.com/drawdb-io/drawdb ![GitHub stars](https://img.shields.io/github/stars/drawdb-io/drawdb?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/drawdb-io/drawdb?style=flat)
+- https://github.com/drawdb-io/drawdb ![GitHub stars](https://img.shields.io/github/stars/drawdb-io/drawdb?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/drawdb-io/drawdb?style=flat)
 
 ### tldraw
 Infinite-canvas whiteboard for sketches and diagrams; also available as an SDK for building canvas apps.
@@ -273,6 +291,7 @@ All curated lists maintained by [shvyac](https://github.com/shvyac):
 - [awesome-local-llm](https://github.com/shvyac/awesome-local-llm) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-local-llm?style=flat&label=%E2%AD%90)
 - [awesome-m5stack-arduino](https://github.com/shvyac/awesome-m5stack-arduino) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-m5stack-arduino?style=flat&label=%E2%AD%90)
 - [awesome-map-gis](https://github.com/shvyac/awesome-map-gis) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-map-gis?style=flat&label=%E2%AD%90)
+- [awesome-mcp-ai](https://github.com/shvyac/awesome-mcp-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-mcp-ai?style=flat&label=%E2%AD%90)
 - [awesome-meshless-cae](https://github.com/shvyac/awesome-meshless-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-meshless-cae?style=flat&label=%E2%AD%90)
 - [awesome-online-services](https://github.com/shvyac/awesome-online-services) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-online-services?style=flat&label=%E2%AD%90)
 - [awesome-open-source-solvers](https://github.com/shvyac/awesome-open-source-solvers) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-open-source-solvers?style=flat&label=%E2%AD%90)
