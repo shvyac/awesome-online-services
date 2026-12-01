@@ -221,6 +221,11 @@ Infinite-canvas whiteboard for sketches and diagrams; also available as an SDK f
 - https://www.tldraw.com/
 - https://github.com/tldraw/tldraw ![GitHub stars](https://img.shields.io/github/stars/tldraw/tldraw?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F28-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/tldraw/tldraw?style=flat)
 
+### Kite
+Browser-based design canvas (also Mac and Windows apps) with frames, components and auto layout; AI agents such as Claude, ChatGPT, Cursor or Codex can draw editable layers in the same file through a hosted MCP server, and any frame copies out as HTML, React or Tailwind. Free plan. *(closed source)*
+
+- https://kite.new/
+
 ### Typst
 Modern markup-based typesetting system (LaTeX alternative) with a collaborative web editor at typst.app; great for math-heavy documents.
 
