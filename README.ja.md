@@ -39,7 +39,7 @@
 - https://codesandbox.io/
 
 ### CodePen
-HTML、CSS、JavaScript のフロントエンド向けプレイグラウンド。デモや UI 実験向き。CodePen 2.0 では複数ファイル対応の新エディタ、組み込みコンパイラ、デプロイ機能が追加された。
+HTML、CSS、JavaScript のフロントエンド向けプレイグラウンド。デモや UI 実験向き。CodePen 2.0（2026 年 7 月公開）では複数ファイル対応の新エディタ、npm パッケージ、組み込みコンパイラ、ワンクリックデプロイが追加された。
 
 - https://codepen.io/
 
@@ -53,7 +53,7 @@ HTML、CSS、JavaScript のフロントエンド向けプレイグラウンド�
 90 以上の言語・フレームワーク（React、Vue、Svelte、Pyodide による Python、Go、Ruby など）に対応した、クライアントサイドで動くオープンソースのコードプレイグラウンド。サーバーもサインアップも不要で、SDK による埋め込みや静的ファイルとしてのセルフホストも可能。
 
 - https://livecodes.io/
-- https://github.com/live-codes/livecodes ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/live-codes/livecodes?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F05%2F08-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/live-codes/livecodes?style=flat)
+- https://github.com/live-codes/livecodes ![GitHub stars](https://img.shields.io/github/stars/live-codes/livecodes?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F05%2F08-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/live-codes/livecodes?style=flat)
 
 ## 言語プレイグラウンド
 
@@ -104,14 +104,14 @@ Colaboratory — ブラウザ上の Python ノートブック（ML／データ�
 WebAssembly で動く、ブラウザ内で完結する Jupyter — サーバーもサインインも不要（Project Jupyter）。
 
 - https://jupyter.org/try-jupyter/lab/
-- https://github.com/jupyterlite/jupyterlite ![GitHub stars](https://img.shields.io/github/stars/jupyterlite/jupyterlite?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jupyterlite/jupyterlite?style=flat)
+- https://github.com/jupyterlite/jupyterlite ![GitHub stars](https://img.shields.io/github/stars/jupyterlite/jupyterlite?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F14-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jupyterlite/jupyterlite?style=flat)
 
 ### marimo
 通常の .py ファイルとして保存されるリアクティブな Python ノートブック。marimo.app は WebAssembly（Pyodide）でブラウザ内だけでノートブックを実行でき、molab は無料のクラウドノートブックサービス。marimo は 2025 年 10 月に CoreWeave が買収。
 
 - https://marimo.app/
 - https://molab.marimo.io/
-- https://github.com/marimo-team/marimo ![GitHub stars](https://img.shields.io/github/stars/marimo-team/marimo?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F19-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/marimo-team/marimo?style=flat)
+- https://github.com/marimo-team/marimo ![GitHub stars](https://img.shields.io/github/stars/marimo-team/marimo?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F03-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/marimo-team/marimo?style=flat)
 
 ## コンバータ・データツール
 
@@ -136,7 +136,7 @@ JSON から型とシリアライザを生成（TypeScript、Go、Rust、Python�
 「サイバー・スイスアーミーナイフ」— エンコード／デコード、ハッシュ、圧縮、パース、操作の連鎖をクライアント側で実行。
 
 - https://gchq.github.io/CyberChef/
-- https://github.com/gchq/CyberChef ![GitHub stars](https://img.shields.io/github/stars/gchq/CyberChef?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F18-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/gchq/CyberChef?style=flat)
+- https://github.com/gchq/CyberChef ![GitHub stars](https://img.shields.io/github/stars/gchq/CyberChef?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F07-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/gchq/CyberChef?style=flat)
 
 ### IT Tools
 開発者向けの便利ツールを集めたオープンソースのコレクション（UUID／ハッシュ生成、各種変換、エンコーダ、ネットワーク計算など）。Docker でセルフホストも可能。
@@ -148,7 +148,17 @@ JSON から型とシリアライザを生成（TypeScript、Go、Rust、Python�
 画像、動画、PDF、JSON、CSV、テキスト、時刻などを扱う 100 以上のブラウザ上ユーティリティを集めた、セルフホスト可能なオープンソースのツールボックス。ファイルはクライアント側で処理され、広告やトラッキングなし。
 
 - https://omnitools.app/
-- https://github.com/iib0011/omni-tools ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/iib0011/omni-tools?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/iib0011/omni-tools?style=flat)
+- https://github.com/iib0011/omni-tools ![GitHub stars](https://img.shields.io/github/stars/iib0011/omni-tools?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/iib0011/omni-tools?style=flat)
+
+### Stirling-PDF
+50 以上の PDF ツール（結合、分割、圧縮、OCR、変換、署名、墨消し）を備えた、セルフホスト可能な Web アプリ。デスクトップ版もあり（Docker でデプロイ可能。オープンソースのコア機能は無料で利用できる）。
+
+- https://github.com/Stirling-Tools/Stirling-PDF ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F13-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Stirling-Tools/Stirling-PDF?style=flat)
+
+### ConvertX
+1000 以上の形式（文書、画像、音声、動画など）に対応した、セルフホスト型のオンラインファイル変換ツール。Docker で動かせ、ファイルを自分のサーバー上に留められる。
+
+- https://github.com/C4illin/ConvertX ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/C4illin/ConvertX?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F28-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/C4illin/ConvertX?style=flat)
 
 ### jwt.io
 JSON Web Token をデコードして検査（ヘッダ／ペイロード／署名）。Auth0（Okta）が運営。
@@ -159,13 +169,13 @@ JSON Web Token をデコードして検査（ヘッダ／ペイロード／署�
 ブラウザ上のオープンソース API クライアント — REST、GraphQL、WebSocket など（Postman の代替）。
 
 - https://hoppscotch.io/
-- https://github.com/hoppscotch/hoppscotch ![GitHub stars](https://img.shields.io/github/stars/hoppscotch/hoppscotch?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F05-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/hoppscotch/hoppscotch?style=flat)
+- https://github.com/hoppscotch/hoppscotch ![GitHub stars](https://img.shields.io/github/stars/hoppscotch/hoppscotch?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/hoppscotch/hoppscotch?style=flat)
 
 ### Swagger Editor
 OpenAPI 定義を編集し、Swagger UI でライブプレビューできる公式のオープンソース・ブラウザエディタ。Swagger Editor 5 は OpenAPI 3.1 や AsyncAPI にも対応。
 
 - https://editor.swagger.io/
-- https://github.com/swagger-api/swagger-editor ![GitHub stars](https://img.shields.io/github/stars/swagger-api/swagger-editor?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F13-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/swagger-api/swagger-editor?style=flat)
+- https://github.com/swagger-api/swagger-editor ![GitHub stars](https://img.shields.io/github/stars/swagger-api/swagger-editor?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F23-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/swagger-api/swagger-editor?style=flat)
 
 ### JSON Crack
 JSON、YAML、XML、CSV をブラウザ上でインタラクティブなグラフとして可視化（オープンソース。有料機能は ToDiagram に移行）。
@@ -177,7 +187,7 @@ JSON、YAML、XML、CSV をブラウザ上でインタラクティブなグラ�
 WebAssembly 版 DuckDB — ローカルの CSV、Parquet、JSON ファイル（またはリモート URL）に対する分析 SQL をブラウザ内だけで実行できる。
 
 - https://shell.duckdb.org/
-- https://github.com/duckdb/duckdb-wasm ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb-wasm?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F12%2F16-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/duckdb/duckdb-wasm?style=flat)
+- https://github.com/duckdb/duckdb-wasm ![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb-wasm?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F12%2F16-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/duckdb/duckdb-wasm?style=flat)
 
 ### crontab.guru
 cron のスケジュール式を手軽に編集し、意味を英語で解説してくれるエディタ（Cronitor 提供）。
@@ -221,7 +231,7 @@ Mermaid ダイアグラム（フローチャート、シーケンス、ER など
 無料のダイアグラムエディタ — フローチャート、UML、ER、ネットワーク図、BPMN など。Visio（.vsdx）、Gliffy、Lucidchart のファイルも読み込める。
 
 - https://app.diagrams.net/
-- https://github.com/jgraph/drawio ![GitHub stars](https://img.shields.io/github/stars/jgraph/drawio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F04-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jgraph/drawio?style=flat)
+- https://github.com/jgraph/drawio ![GitHub stars](https://img.shields.io/github/stars/jgraph/drawio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F14-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jgraph/drawio?style=flat)
 
 ### drawDB
 ブラウザで動く無料・オープンソースのデータベース図（ER 図）エディタ — スキーマを視覚的に設計し、MySQL、PostgreSQL、SQLite、SQL Server などの SQL をエクスポート。v1.9 では読み取り専用クエリの結果を貼り付けて既存データベースのスキーマを取り込める（接続文字列は不要）。サインアップ不要。
@@ -290,9 +300,12 @@ SVGO の Web GUI — ブラウザ上で SVG ファイルを最小化・整理。
 
 [shvyac](https://github.com/shvyac) が管理しているキュレーションリストの一覧:
 
+- [awesome-ai-dev-tools](https://github.com/shvyac/awesome-ai-dev-tools) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ai-dev-tools?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ai-dev-tools?style=flat&label=%F0%9F%8D%B4)
 - [awesome-AI-Powered-Executive-Dashboards](https://github.com/shvyac/awesome-AI-Powered-Executive-Dashboards) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-AI-Powered-Executive-Dashboards?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-AI-Powered-Executive-Dashboards?style=flat&label=%F0%9F%8D%B4)
 - [awesome-ai-tool-for-mechanical-engineering](https://github.com/shvyac/awesome-ai-tool-for-mechanical-engineering) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ai-tool-for-mechanical-engineering?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ai-tool-for-mechanical-engineering?style=flat&label=%F0%9F%8D%B4)
 - [awesome-audio-softwares](https://github.com/shvyac/awesome-audio-softwares) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-audio-softwares?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-audio-softwares?style=flat&label=%F0%9F%8D%B4)
+- [awesome-automotive-cae](https://github.com/shvyac/awesome-automotive-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-automotive-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-automotive-cae?style=flat&label=%F0%9F%8D%B4)
+- [awesome-automotive-todo-mcp](https://github.com/shvyac/awesome-automotive-todo-mcp) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-automotive-todo-mcp?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-automotive-todo-mcp?style=flat&label=%F0%9F%8D%B4)
 - [awesome-azure-ai-dynamics365-security](https://github.com/shvyac/awesome-azure-ai-dynamics365-security) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-azure-ai-dynamics365-security?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-azure-ai-dynamics365-security?style=flat&label=%F0%9F%8D%B4)
 - [awesome-ballroom-dance](https://github.com/shvyac/awesome-ballroom-dance) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ballroom-dance?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ballroom-dance?style=flat&label=%F0%9F%8D%B4)
 - [awesome-cad-cae](https://github.com/shvyac/awesome-cad-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-cad-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-cad-cae?style=flat&label=%F0%9F%8D%B4)
@@ -315,3 +328,4 @@ SVGO の Web GUI — ブラウザ上で SVG ファイルを最小化・整理。
 - [awesome-redmine-ai](https://github.com/shvyac/awesome-redmine-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-redmine-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-redmine-ai?style=flat&label=%F0%9F%8D%B4)
 - [awesome-requirements-system-ai](https://github.com/shvyac/awesome-requirements-system-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-requirements-system-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-requirements-system-ai?style=flat&label=%F0%9F%8D%B4)
 - [awesome-trading-stock](https://github.com/shvyac/awesome-trading-stock) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-trading-stock?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-trading-stock?style=flat&label=%F0%9F%8D%B4)
+- [awesome-web-app-design](https://github.com/shvyac/awesome-web-app-design) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-web-app-design?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-web-app-design?style=flat&label=%F0%9F%8D%B4)

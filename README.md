@@ -25,7 +25,7 @@ Online code sandbox with live preview, templates, and collaboration — strong f
 - https://codesandbox.io/
 
 ### CodePen
-HTML, CSS, and JavaScript front-end playground for demos and UI experiments. CodePen 2.0 adds a new editor with multiple files, a built-in compiler, and deployment.
+HTML, CSS, and JavaScript front-end playground for demos and UI experiments. CodePen 2.0 (launched July 2026) adds a new editor with multiple files, npm packages, a built-in compiler, and one-click deployment.
 
 - https://codepen.io/
 
@@ -39,7 +39,7 @@ Collaborative JavaScript debugging with live HTML/CSS/JS output. Open source but
 Open-source, client-side code playground supporting 90+ languages and frameworks (React, Vue, Svelte, Python via Pyodide, Go, Ruby, and more) — no server or sign-up needed; embeddable via an SDK and self-hostable as static files.
 
 - https://livecodes.io/
-- https://github.com/live-codes/livecodes ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/live-codes/livecodes?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F05%2F08-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/live-codes/livecodes?style=flat)
+- https://github.com/live-codes/livecodes ![GitHub stars](https://img.shields.io/github/stars/live-codes/livecodes?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F05%2F08-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/live-codes/livecodes?style=flat)
 
 ## Language playgrounds
 
@@ -90,14 +90,14 @@ Colaboratory — Python notebooks in the browser (great for ML / data work).
 WebAssembly-powered Jupyter that runs entirely in the browser — no server or sign-in needed (Project Jupyter).
 
 - https://jupyter.org/try-jupyter/lab/
-- https://github.com/jupyterlite/jupyterlite ![GitHub stars](https://img.shields.io/github/stars/jupyterlite/jupyterlite?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jupyterlite/jupyterlite?style=flat)
+- https://github.com/jupyterlite/jupyterlite ![GitHub stars](https://img.shields.io/github/stars/jupyterlite/jupyterlite?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F14-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jupyterlite/jupyterlite?style=flat)
 
 ### marimo
 Reactive Python notebooks stored as plain .py files. marimo.app runs notebooks entirely in the browser via WebAssembly (Pyodide), and molab is the free cloud notebook service. marimo was acquired by CoreWeave in October 2025.
 
 - https://marimo.app/
 - https://molab.marimo.io/
-- https://github.com/marimo-team/marimo ![GitHub stars](https://img.shields.io/github/stars/marimo-team/marimo?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F19-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/marimo-team/marimo?style=flat)
+- https://github.com/marimo-team/marimo ![GitHub stars](https://img.shields.io/github/stars/marimo-team/marimo?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F03-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/marimo-team/marimo?style=flat)
 
 ## Converters & data tools
 
@@ -122,7 +122,7 @@ Code transformers — JSON → TypeScript, SVG → JSX, CSS → Tailwind, and mo
 “Cyber Swiss Army Knife” — encode/decode, hash, compress, parse, and chain operations client-side.
 
 - https://gchq.github.io/CyberChef/
-- https://github.com/gchq/CyberChef ![GitHub stars](https://img.shields.io/github/stars/gchq/CyberChef?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F18-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/gchq/CyberChef?style=flat)
+- https://github.com/gchq/CyberChef ![GitHub stars](https://img.shields.io/github/stars/gchq/CyberChef?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F07-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/gchq/CyberChef?style=flat)
 
 ### IT Tools
 Open-source collection of handy developer utilities (UUID/hash generators, converters, encoders, network calculators, and more); self-hostable via Docker.
@@ -134,7 +134,17 @@ Open-source collection of handy developer utilities (UUID/hash generators, conve
 Open-source, self-hostable toolbox of 100+ browser-based utilities for images, video, PDF, JSON, CSV, text, and time — files are processed client-side, with no ads or tracking.
 
 - https://omnitools.app/
-- https://github.com/iib0011/omni-tools ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/iib0011/omni-tools?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/iib0011/omni-tools?style=flat)
+- https://github.com/iib0011/omni-tools ![GitHub stars](https://img.shields.io/github/stars/iib0011/omni-tools?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/iib0011/omni-tools?style=flat)
+
+### Stirling-PDF
+Self-hostable web app with 50+ PDF tools — merge, split, compress, OCR, convert, sign, and redact — also available as a desktop app (Docker deployment; the open-source core is free to use).
+
+- https://github.com/Stirling-Tools/Stirling-PDF ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F13-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Stirling-Tools/Stirling-PDF?style=flat)
+
+### ConvertX
+Self-hosted online file converter supporting 1000+ formats (documents, images, audio, video, and more); runs in Docker and keeps files on your own server.
+
+- https://github.com/C4illin/ConvertX ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/C4illin/ConvertX?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F28-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/C4illin/ConvertX?style=flat)
 
 ### jwt.io
 Decode and inspect JSON Web Tokens (header / payload / signature). Run by Auth0 (Okta).
@@ -145,13 +155,13 @@ Decode and inspect JSON Web Tokens (header / payload / signature). Run by Auth0 
 Open-source API client in the browser — REST, GraphQL, WebSocket, and more (Postman alternative).
 
 - https://hoppscotch.io/
-- https://github.com/hoppscotch/hoppscotch ![GitHub stars](https://img.shields.io/github/stars/hoppscotch/hoppscotch?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F05-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/hoppscotch/hoppscotch?style=flat)
+- https://github.com/hoppscotch/hoppscotch ![GitHub stars](https://img.shields.io/github/stars/hoppscotch/hoppscotch?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/hoppscotch/hoppscotch?style=flat)
 
 ### Swagger Editor
 Official open-source browser editor for OpenAPI definitions with a live Swagger UI preview; Swagger Editor 5 also supports OpenAPI 3.1 and AsyncAPI.
 
 - https://editor.swagger.io/
-- https://github.com/swagger-api/swagger-editor ![GitHub stars](https://img.shields.io/github/stars/swagger-api/swagger-editor?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F13-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/swagger-api/swagger-editor?style=flat)
+- https://github.com/swagger-api/swagger-editor ![GitHub stars](https://img.shields.io/github/stars/swagger-api/swagger-editor?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F23-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/swagger-api/swagger-editor?style=flat)
 
 ### JSON Crack
 Visualize JSON, YAML, XML, and CSV as interactive graphs in the browser (open source; premium features moved to ToDiagram).
@@ -163,7 +173,7 @@ Visualize JSON, YAML, XML, and CSV as interactive graphs in the browser (open so
 DuckDB compiled to WebAssembly — run analytical SQL on local CSV, Parquet, and JSON files (or remote URLs) entirely in the browser.
 
 - https://shell.duckdb.org/
-- https://github.com/duckdb/duckdb-wasm ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb-wasm?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F12%2F16-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/duckdb/duckdb-wasm?style=flat)
+- https://github.com/duckdb/duckdb-wasm ![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb-wasm?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F12%2F16-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/duckdb/duckdb-wasm?style=flat)
 
 ### crontab.guru
 Quick and simple editor for cron schedule expressions, with a plain-English explanation (by Cronitor).
@@ -207,7 +217,7 @@ Hand-drawn style whiteboard for diagrams and sketches — shareable links.
 Free diagram editor — flowcharts, UML, ER, network, and BPMN; imports Visio (.vsdx), Gliffy, and Lucidchart files.
 
 - https://app.diagrams.net/
-- https://github.com/jgraph/drawio ![GitHub stars](https://img.shields.io/github/stars/jgraph/drawio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F04-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jgraph/drawio?style=flat)
+- https://github.com/jgraph/drawio ![GitHub stars](https://img.shields.io/github/stars/jgraph/drawio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F14-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jgraph/drawio?style=flat)
 
 ### drawDB
 Free, open-source database diagram (ER) editor that runs in the browser — design schemas visually and export SQL for MySQL, PostgreSQL, SQLite, SQL Server, and more; v1.9 can also import an existing database schema via a read-only query (no connection string needed). No sign-up needed.
@@ -276,9 +286,12 @@ Related awesome lists:
 
 All curated lists maintained by [shvyac](https://github.com/shvyac):
 
+- [awesome-ai-dev-tools](https://github.com/shvyac/awesome-ai-dev-tools) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ai-dev-tools?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ai-dev-tools?style=flat&label=%F0%9F%8D%B4)
 - [awesome-AI-Powered-Executive-Dashboards](https://github.com/shvyac/awesome-AI-Powered-Executive-Dashboards) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-AI-Powered-Executive-Dashboards?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-AI-Powered-Executive-Dashboards?style=flat&label=%F0%9F%8D%B4)
 - [awesome-ai-tool-for-mechanical-engineering](https://github.com/shvyac/awesome-ai-tool-for-mechanical-engineering) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ai-tool-for-mechanical-engineering?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ai-tool-for-mechanical-engineering?style=flat&label=%F0%9F%8D%B4)
 - [awesome-audio-softwares](https://github.com/shvyac/awesome-audio-softwares) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-audio-softwares?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-audio-softwares?style=flat&label=%F0%9F%8D%B4)
+- [awesome-automotive-cae](https://github.com/shvyac/awesome-automotive-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-automotive-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-automotive-cae?style=flat&label=%F0%9F%8D%B4)
+- [awesome-automotive-todo-mcp](https://github.com/shvyac/awesome-automotive-todo-mcp) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-automotive-todo-mcp?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-automotive-todo-mcp?style=flat&label=%F0%9F%8D%B4)
 - [awesome-azure-ai-dynamics365-security](https://github.com/shvyac/awesome-azure-ai-dynamics365-security) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-azure-ai-dynamics365-security?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-azure-ai-dynamics365-security?style=flat&label=%F0%9F%8D%B4)
 - [awesome-ballroom-dance](https://github.com/shvyac/awesome-ballroom-dance) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ballroom-dance?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ballroom-dance?style=flat&label=%F0%9F%8D%B4)
 - [awesome-cad-cae](https://github.com/shvyac/awesome-cad-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-cad-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-cad-cae?style=flat&label=%F0%9F%8D%B4)
@@ -301,3 +314,4 @@ All curated lists maintained by [shvyac](https://github.com/shvyac):
 - [awesome-redmine-ai](https://github.com/shvyac/awesome-redmine-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-redmine-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-redmine-ai?style=flat&label=%F0%9F%8D%B4)
 - [awesome-requirements-system-ai](https://github.com/shvyac/awesome-requirements-system-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-requirements-system-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-requirements-system-ai?style=flat&label=%F0%9F%8D%B4)
 - [awesome-trading-stock](https://github.com/shvyac/awesome-trading-stock) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-trading-stock?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-trading-stock?style=flat&label=%F0%9F%8D%B4)
+- [awesome-web-app-design](https://github.com/shvyac/awesome-web-app-design) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-web-app-design?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-web-app-design?style=flat&label=%F0%9F%8D%B4)
