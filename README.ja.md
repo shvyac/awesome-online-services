@@ -245,6 +245,11 @@ Mermaid ダイアグラム（フローチャート、シーケンス、ER など
 - https://www.tldraw.com/
 - https://github.com/tldraw/tldraw ![](https://shvyac.github.io/b/tldraw/tldraw.svg)
 
+### Kite
+ブラウザベースのデザインキャンバス（Mac／Windows アプリもあり）。フレーム、コンポーネント、オートレイアウトを備え、Claude、ChatGPT、Cursor、Codex などの AI エージェントがホスト型 MCP サーバーを通じて同じファイルに編集可能なレイヤーを描画でき、任意のフレームを HTML、React、Tailwind としてコピーできます。無料プランあり。*(closed source)*
+
+- https://kite.new/
+
 ### Typst
 マークアップベースのモダンな組版システム（LaTeX の代替）。typst.app で共同編集できる Web エディタを提供し、数式の多い文書に便利。
 
